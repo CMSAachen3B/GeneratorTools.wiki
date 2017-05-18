@@ -1,0 +1,39 @@
+# Generator Tools
+# Table of Contents
+
+* to do
+
+## Requirements
+
+* to do
+
+## Madgraph & Gridpack
+1. Clone this repository by typing `git clone https://github.com/CMSAachen3B/GeneratorTools.git` in the directory you would like to clone it into
+2. Run `checkout_madgraph.sh`. This should install the latest version of madgraph. **note:** If this does not work a new version may have come out. You can probably amend this by changing the version written in the script.
+3. The following resources can be used to help get to grips with Madgraph
+
+    https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/ManualAndHelp
+
+    https://twiki.cern.ch/twiki/bin/view/CMSPublic/MadgraphTutorial
+
+4. If you plan to use a model that is not already included in madgraph or available online you may need to create your own by editing the files inside the directory `/MG5_aMC_v2_5_3/models/usrmod_v4`. The `README.txt` is fairly self explanatory. You can test that this works by using it in event production but you should not use the model when generating the event that you intend to make a gridpack for.
+
+5. Once you are comfortable with madgraph produce a gridpack using the following guide
+
+    https://twiki.cern.ch/twiki/bin/viewauth/CMS/QuickGuideMadGraph5aMCatNLO 
+
+    and the following repository
+
+    https://github.com/mharrend/privateMCproduction
+
+    If you would like to make a gridpack for an event you have already generated you can find the cards you need in the event folder. **note:** you may need to change a card from an LO card into an NLO card. As you will work on lxplus for this step it is useful to know that you can copy files between lxplus and your machine using `scp`, for example:
+
+    `scp -r <username>@lxplus.cern.ch:/<file path>/<file> <local directory>`
+
+    will copy a file from the lxplus machine to your local machine.
+
+6. If you want to use your model, unzip your gridpack, place your model folder in `<gridpack folder>/mgbasedir/models`, edit `/process/madevent/Cards/proc_card_mg5.dat` to include the line `import model <model name>` and add any other processes that may not have been allowed without the model and then zip it back up using `tar -cJpsf <gridpackname>.tar.xz mgbasedir process runcmsgrid.sh gridpack_generation.log`.
+
+## MC Production
+
+To do
