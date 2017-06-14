@@ -36,4 +36,6 @@
 
 ## MC Production
 
-To do
+1. Place your gridpack into the data folder `CMSAachen3B/GeneratorTools/data/` and edit the appropriate parts of `lfv_LHElevelProduction.sh` to have it use your gridpack.
+
+2. Be sure that your grid certificate is initialised (check with `voms-proxy-info` and if it is not initialised use `voms-proxy-init`) and then type ./lfv_LHElevelProduction.sh in order to produce LHE level events.
