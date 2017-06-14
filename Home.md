@@ -48,3 +48,14 @@ Be aware that if you have any trouble with any part of this guide you may find h
 2. Be sure that your grid certificate is initialised (check with `voms-proxy-info` and if it is not initialised use `voms-proxy-init`) and then type ./lfv_LHElevelProduction.sh in order to produce LHE level events. (NOTE: lfv_LHElevelProduction.sh doesn't actually exist yet. Will implement ASAP)
 
 3. ...?
+
+## File Structure
+
+### Run File
+???
+### Crab Config
+???
+### PSet file
+???
+### Node Script
+???
