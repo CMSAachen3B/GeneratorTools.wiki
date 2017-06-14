@@ -3,14 +3,16 @@
 This wiki will explain how to use the resources provided in the GeneratorTools repository to create a gridpack using Madgraph and generate LHE, GENSIM and MiniAOD level files.
 Be aware that if you have any trouble with any part of this guide you may find help at hypernews.cern.ch
 # Table of Contents
-## 1. Requirements
-## 2. Madgraph & Gridpack
-## 3. MC Production
-* to do
+### 1. Requirements
+### 2. Madgraph & Gridpack
+### 3. MC Production
 
 ## Requirements
 
-* to do
+* Grid Certificate
+* CERN computing account
+* Access to LXPLUS
+* ???
 
 ## Madgraph & Gridpack
 1. Clone this repository by typing `git clone https://github.com/CMSAachen3B/GeneratorTools.git` in the directory you would like to clone it into. When I tested these scripts I had this extracted into CMSSW_7_1_20_patch2/src/ so it may be advisable to do this if anything does not work. Note: may  be more correct to either clone to 7_4_7 or no CMSSW directory as this caused problems when trying to generate LHE files (as they also used CMSSW_7_1_20_patch2).
