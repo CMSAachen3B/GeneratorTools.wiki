@@ -6,7 +6,7 @@ Be aware that if you have any trouble with any part of this guide you may find h
 ### 1. Requirements
 ### 2. Madgraph & Gridpack
 ### 3. MC Production
-
+### 4. File Structure
 ## Requirements
 
 * Grid Certificate
