@@ -52,10 +52,10 @@ Be aware that if you have any trouble with any part of this guide you may find h
 ## File Structure
 
 ### Run File
-???
+These scripts, when given the correct inputs should submit crab jobs that produce LHE, GENSIM or MiniAOD root files. They edit the various other files to contain information required to submit the crab jobs and perform the necessary tasks on the node and also set up the required CMSSW versions.
 ### Crab Config
-???
-### PSet file
-???
+The crab config files are normally used in this command `crab submit <crabconfig.py>` which is in our case included in the run files. This file tells CRAB exactly what to do and how to submit the jobs to the grid. 
 ### Node Script
-???
+The node script contains the tasks to be carried out by the node computers. In most cases only tells node to use the PSet file but lines can be added here for debugging purposes.
+### PSet file
+The PSet files tell the cmsRun command what to do on the node machines. Gives the input file names and output file names and tells the node computers ho exactly to manipulate the input and output root files.
