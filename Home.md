@@ -45,9 +45,13 @@ Be aware that if you have any trouble with any part of this guide you may find h
 
 1. Place your gridpack into the data folder `CMSAachen3B/GeneratorTools/data/` and edit the appropriate parts of `lfv_LHElevelProduction.sh` to have it use your gridpack.
 
-2. Be sure that your grid certificate is initialised (check with `voms-proxy-info` and if it is not initialised use `voms-proxy-init`) and then type ./lfv_LHElevelProduction.sh in order to produce LHE level events. (NOTE: lfv_LHElevelProduction.sh doesn't actually exist yet. Will implement ASAP)
+2. Edit the file named `lvf_LHElevelProduction.sh` to change the number of events, work directory, gridpack location and whether or not to use CRAB. These parameters are all located at the very top of the code and should be quite easy to find. The number of events is fairly self explanatory, the gridpack location is the relative directory of the gridpack, the work directory is the relative directory in which you want to install the various CMSSW versions required and it is recommended to run the code once with USECRAB set to false and then set USECRAB to true (to make sure that the events are produced correctly locally before submitting to the grid and potentially publishing bad data). (NOTE: all directories specified in the code should be relative directories.
 
-3. ...?
+3. If you are submitting to CRAB you should change `config.Data.outputPrimaryDataset` in `python/lfv/lfv_LHEcrabConfig.py`. These primary dataset names should be fairly descriptive, for example: I use LFV_ZToL1L2_13TeV_madgraph_pythia8. As a rule you can follow the convention <process>_<beam energy>_<tools used to produce data> but you can look at other datasets on dbs in order to get an idea.
+
+4. Be sure that your grid certificate is initialised (check with `voms-proxy-info` and if it is not initialised use `voms-proxy-init`) and then type `./lfv_LHElevelProduction.sh` in order to produce LHE level events. (NOTE: lfv_LHElevelProduction.sh doesn't actually exist yet. Will implement ASAP)
+
+5. ...?
 
 ## File Structure
 
