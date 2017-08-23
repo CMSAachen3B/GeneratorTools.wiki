@@ -52,7 +52,7 @@ Be aware that if you have any trouble with any part of this guide you may find h
 
 5. The CRAB jobs will tend to fail for various reasons. One such reason is that sometimes more memory is required to perform the task than expected. After the jobs are submitted and running you can use this command to resubmit the ones which fail `while true; do crab resubmit <directory of crab.log> --maxmemory 6000; sleep 300; done`. The crab.log file can usually be found in the CMSSW base used for the production step and then under `src/crab_projects/crab_privateMCProduction...` This command resubmits failed jobs with more memory available, waits 5 minutes and then tries again. Depending on how many events you are generating it may take some time for these jobs to finish. It is recommended that you run these jobs over night or over the weekend.
 
-6. After the LHE events have been generated you should paste the DAS url or directory of the LHE files into `lfv_GENSIMlevelProduction.sh` and also edit the crab config file as appropriate. Run this script similarly to the LHE level production script and once again run the resubmission script.
+6. After the LHE events have been generated you should paste the DAS url or directory of the LHE files into `lfv_GENSIMlevelProduction.sh` and also edit the crab config file as appropriate. You can find the DAS url by searching for your dataset on [DAS](https://cmsweb.cern.ch/das/) or by using `crab status <directory of crab.log>`. Run this script similarly to the LHE level production script and once again run the resubmission script.
 
 7. Repeat step 6 for the `lfv_MiniAODlevelProduction.sh` script.
 
