@@ -2,10 +2,10 @@
 This guide will explain how to use the resources provided in the GeneratorTools repository to produce private Monte Carlo samples. This guide will explain how to create a gridpack using Madgraph and generate LHE, GENSIM and MiniAOD level files.
 Be aware that if you have any trouble with any part of this guide you may find help at hypernews.cern.ch
 # Table of Contents
-### 1. Requirements
-### 2. Madgraph & Gridpack
-### 3. MC Production
-### 4. File Structure
+### [1. Requirements](https://github.com/CMSAachen3B/GeneratorTools/wiki/Private-MC-Production-Guide#requirements)
+### [2. Madgraph & Gridpack](https://github.com/CMSAachen3B/GeneratorTools/wiki/Private-MC-Production-Guide#madgraph--gridpack)
+### [3. MC Production](https://github.com/CMSAachen3B/GeneratorTools/wiki/Private-MC-Production-Guide#mc-production)
+### [4. File Structure](https://github.com/CMSAachen3B/GeneratorTools/wiki/Private-MC-Production-Guide#file-structure)
 ## Requirements
 
 * Grid Certificate
