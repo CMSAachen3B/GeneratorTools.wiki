@@ -37,7 +37,7 @@ Be aware that if you have any trouble with any part of this guide you may find h
 
     will copy a file from the lxplus machine to your local machine.
 
-6. If you want to use your model, unzip your gridpack, place your model folder in `<gridpack folder>/mgbasedir/models`, edit `/process/madevent/Cards/proc_card_mg5.dat` to include the line `import model <model name>` and add any other processes that may not have been allowed without the model and then zip it back up using `tar -cJpsf <gridpackname>.tar.xz mgbasedir process runcmsgrid.sh gridpack_generation.log`.
+6. If you want to use your model, unzip your gridpack using `tar xfJ <gridpackname>.tar.xz -C <gridpackname>`, place your model folder in `<gridpack folder>/mgbasedir/models`, edit `/process/madevent/Cards/proc_card_mg5.dat` to include the line `import model <model name>` and add any other processes that may not have been allowed without the model and then zip it back up using `tar -cJpsf <gridpackname>.tar.xz mgbasedir process runcmsgrid.sh gridpack_generation.log`.
 
 ## MC Production
 
